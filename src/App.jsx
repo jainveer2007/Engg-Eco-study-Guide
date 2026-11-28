@@ -102,7 +102,7 @@ function StudyGuideWorkspace({ mode = 'lesson' }) {
   return (
     <div
       ref={appRootRef}
-      className="h-screen flex overflow-hidden"
+      className="h-screen flex overflow-visible lg:overflow-hidden"
       style={{ backgroundColor: 'var(--bg)' }}
     >
       <Sidebar
