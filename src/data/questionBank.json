@@ -1,0 +1,2557 @@
+{
+  "title": "MEE2003 Engineering Economics — Topic-wise Question Bank",
+  "source_basis": [
+    "All_Economics_Combined.pdf (uploaded combined study material)",
+    "Lecture_5.pptx (demand, supply and elasticity numerical problems)",
+    "Lecture_7(numericals).pdf (elasticity of demand practice numericals)",
+    "EOQ_L13 (1).ppt and EOQ practice Ques (1).docx were reviewed but EOQ is not included because it is not one of the 27 supplied syllabus topics.",
+    "XIRR: the syllabus names XIRR, but the uploaded combined lecture material does not provide a detailed XIRR explanation; the two XIRR concept questions use the standard distinction between date-based XIRR and equally spaced-period IRR."
+  ],
+  "format_version": "1.0",
+  "topics": [
+    {
+      "id": "01",
+      "title": "Introduction to Engineering Economics: Nature, Scope & Basic Problems",
+      "difficulty": "easy",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T01-Q01",
+          "type": "single_select",
+          "question": "What is the central economic problem that arises when human wants exceed available resources?",
+          "options": [
+            "Inflation",
+            "Unemployment",
+            "Depreciation",
+            "Scarcity"
+          ],
+          "correctIndex": 3,
+          "explanation": "Scarcity exists because resources are limited while human wants are unlimited."
+        },
+        {
+          "id": "T01-Q02",
+          "type": "single_select",
+          "question": "Which set correctly states the three basic economic problems?",
+          "options": [
+            "How to save, how to borrow, and how to spend",
+            "What to produce, how to produce, and for whom to produce",
+            "When to invest, where to sell, and how to advertise",
+            "What to import, what to export, and how to tax"
+          ],
+          "correctIndex": 1,
+          "explanation": "The basic problems concern the choice of goods and quantities, production methods, and distribution of output."
+        },
+        {
+          "id": "T01-Q03",
+          "type": "single_select",
+          "question": "Engineering economics primarily combines engineering analysis with:",
+          "options": [
+            "Only the physical laws of production",
+            "Political campaigning",
+            "Historical description of inventions",
+            "Assessment of economic worth and cost"
+          ],
+          "correctIndex": 3,
+          "explanation": "Engineering creates goods and services using physical principles; engineering economics assesses their worth in economic terms."
+        },
+        {
+          "id": "T01-Q04",
+          "type": "single_select",
+          "question": "A firm has limited labour and capital and must choose between two projects. This is primarily an example of:",
+          "options": [
+            "Market segmentation",
+            "Resource allocation",
+            "Unlimited production",
+            "Price discrimination"
+          ],
+          "correctIndex": 1,
+          "explanation": "Scarce resources must be allocated among competing uses."
+        },
+        {
+          "id": "T01-Q05",
+          "type": "single_select",
+          "question": "Which statement best describes opportunity cost?",
+          "options": [
+            "The total money already spent on a project",
+            "The market price of every input",
+            "The accounting profit earned",
+            "The value of the next-best alternative forgone"
+          ],
+          "correctIndex": 3,
+          "explanation": "Opportunity cost is the value of the next-best alternative sacrificed when a choice is made."
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Microeconomics, Macroeconomics, Economic Goals & Efficiency",
+      "difficulty": "moderate",
+      "questionCount": 6,
+      "questions": [
+        {
+          "id": "T02-Q01",
+          "type": "single_select",
+          "question": "Which subject primarily studies the behaviour of an individual consumer or firm?",
+          "options": [
+            "Microeconomics",
+            "Macroeconomics",
+            "Public finance only",
+            "International accounting"
+          ],
+          "correctIndex": 0,
+          "explanation": "Microeconomics examines individual decision-makers and specific markets."
+        },
+        {
+          "id": "T02-Q02",
+          "type": "single_select",
+          "question": "A study of national income, inflation and unemployment belongs mainly to:",
+          "options": [
+            "Industrial design",
+            "Cost accounting",
+            "Macroeconomics",
+            "Microeconomics"
+          ],
+          "correctIndex": 2,
+          "explanation": "Macroeconomics studies economy-wide aggregates such as output, price levels and employment."
+        },
+        {
+          "id": "T02-Q03",
+          "type": "single_select",
+          "question": "Which of the following is identified as a basic economic goal in the study material?",
+          "options": [
+            "Price stability",
+            "Maximizing imports regardless of cost",
+            "Eliminating all consumer choice",
+            "Keeping output permanently constant"
+          ],
+          "correctIndex": 0,
+          "explanation": "The listed economic goals include high employment, price stability, equitable income distribution and growth."
+        },
+        {
+          "id": "T02-Q04",
+          "type": "single_select",
+          "question": "A production method that obtains more output from the same quantity of inputs improves:",
+          "options": [
+            "Market capitalization",
+            "Cross elasticity",
+            "Technical efficiency",
+            "Income elasticity"
+          ],
+          "correctIndex": 2,
+          "explanation": "Technical efficiency relates system output to system input."
+        },
+        {
+          "id": "T02-Q05",
+          "type": "single_select",
+          "question": "Economic efficiency is most directly concerned with comparing:",
+          "options": [
+            "System worth with system cost",
+            "System output with system input only",
+            "Price with income only",
+            "Tax revenue with population"
+          ],
+          "correctIndex": 0,
+          "explanation": "Economic efficiency evaluates the worth of a system relative to its cost."
+        },
+        {
+          "id": "T02-Q06",
+          "type": "single_select",
+          "question": "Why may economic goals conflict with one another?",
+          "options": [
+            "Resources are always unlimited",
+            "Economic goals never influence decisions",
+            "A policy that improves one goal can adversely affect another",
+            "All goals are identical measures"
+          ],
+          "correctIndex": 2,
+          "explanation": "The material notes that goals are interdependent but not always complementary; for example, policies may create trade-offs."
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Theory of Demand and Supply",
+      "difficulty": "moderate",
+      "questionCount": 6,
+      "questions": [
+        {
+          "id": "T03-Q01",
+          "type": "single_select",
+          "question": "Demand for a commodity is best defined as:",
+          "options": [
+            "The amount of a commodity stored by a seller",
+            "Desire backed by purchasing power and willingness to buy",
+            "Any wish to possess a commodity",
+            "The quantity firms manufacture"
+          ],
+          "correctIndex": 1,
+          "explanation": "Demand requires desire, ability to pay and willingness to purchase."
+        },
+        {
+          "id": "T03-Q02",
+          "type": "single_select",
+          "question": "The law of demand states that, other things remaining constant:",
+          "options": [
+            "Quantity demanded rises whenever price rises",
+            "Price and quantity demanded always move together",
+            "Demand is independent of price",
+            "Quantity demanded generally falls when price rises"
+          ],
+          "correctIndex": 3,
+          "explanation": "The law of demand describes an inverse relationship between own price and quantity demanded, ceteris paribus."
+        },
+        {
+          "id": "T03-Q03",
+          "type": "single_select",
+          "question": "A demand curve normally slopes downward from left to right because of:",
+          "options": [
+            "A change in production technology",
+            "The inverse price-quantity demanded relationship",
+            "A direct relationship between price and demand",
+            "A constant supply schedule"
+          ],
+          "correctIndex": 1,
+          "explanation": "A higher own price generally leads to a lower quantity demanded."
+        },
+        {
+          "id": "T03-Q04",
+          "type": "single_select",
+          "question": "Supply refers to the quantity producers are:",
+          "options": [
+            "Able to consume at different income levels",
+            "Required to store permanently",
+            "Willing to buy from consumers",
+            "Willing to sell at different prices per unit of time"
+          ],
+          "correctIndex": 3,
+          "explanation": "Supply is the quantity producers are willing to sell at different prices during a period."
+        },
+        {
+          "id": "T03-Q05",
+          "type": "single_select",
+          "question": "Why may a producer supply more at a higher market price?",
+          "options": [
+            "Technology necessarily becomes worse",
+            "A higher price can make additional production more profitable",
+            "Higher prices always reduce production costs",
+            "Consumers demand less at every price"
+          ],
+          "correctIndex": 1,
+          "explanation": "The material explains that higher prices can mean higher profits and encourage greater supply."
+        },
+        {
+          "id": "T03-Q06",
+          "type": "single_select",
+          "question": "Which effect explains a consumer switching from a relatively more expensive commodity to a substitute?",
+          "options": [
+            "Income accounting effect",
+            "Depreciation effect",
+            "Inventory effect",
+            "Substitution effect"
+          ],
+          "correctIndex": 3,
+          "explanation": "The substitution effect occurs when relative price changes make an alternative more attractive."
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Demand and Supply Analysis: Determinants & Curve Shifts",
+      "difficulty": "moderate",
+      "questionCount": 6,
+      "questions": [
+        {
+          "id": "T04-Q01",
+          "type": "single_select",
+          "question": "An increase in consumer income increases demand for a normal good. What happens to its demand curve?",
+          "options": [
+            "It becomes vertical",
+            "There is only movement along the same curve",
+            "It shifts right",
+            "It shifts left"
+          ],
+          "correctIndex": 2,
+          "explanation": "For a normal good, higher income increases demand, shifting the demand curve right."
+        },
+        {
+          "id": "T04-Q02",
+          "type": "single_select",
+          "question": "If the price of tea rises and coffee is a substitute, demand for coffee is likely to:",
+          "options": [
+            "Increase",
+            "Decrease",
+            "Remain necessarily zero",
+            "Become perfectly inelastic"
+          ],
+          "correctIndex": 0,
+          "explanation": "Substitutes can be used in place of one another; a higher tea price can increase coffee demand."
+        },
+        {
+          "id": "T04-Q03",
+          "type": "single_select",
+          "question": "A fall in the price of a complement is likely to:",
+          "options": [
+            "Reduce supply of both goods",
+            "Cause movement along the related good's supply curve",
+            "Increase demand for the related good",
+            "Decrease demand for the related good"
+          ],
+          "correctIndex": 2,
+          "explanation": "Complementary goods are consumed together, so a lower complement price can increase demand for the other good."
+        },
+        {
+          "id": "T04-Q04",
+          "type": "single_select",
+          "question": "An improvement in production technology generally causes:",
+          "options": [
+            "A rightward shift of the supply curve",
+            "A leftward shift of the supply curve",
+            "A movement up the demand curve",
+            "A reduction in market demand"
+          ],
+          "correctIndex": 0,
+          "explanation": "Improved technology can lower production costs and increase the quantity supplied at each price."
+        },
+        {
+          "id": "T04-Q05",
+          "type": "single_select",
+          "question": "A change in the commodity's own price, with other determinants unchanged, causes:",
+          "options": [
+            "A shift of the supply curve in every case",
+            "A change in consumer income",
+            "A change in quantity demanded along the demand curve",
+            "A shift of the entire demand curve"
+          ],
+          "correctIndex": 2,
+          "explanation": "A change in own price causes movement along the demand curve; non-price determinants shift the curve."
+        },
+        {
+          "id": "T04-Q06",
+          "type": "single_select",
+          "question": "Which factor is an additional determinant of market demand compared with demand by a single consumer?",
+          "options": [
+            "Size of the market population",
+            "The individual consumer's taste only",
+            "The commodity's own price only",
+            "The production method of one firm"
+          ],
+          "correctIndex": 0,
+          "explanation": "Market demand includes the determinants of individual demand and additional market-level factors such as population size."
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Demand and Supply Analysis (Numerical Problems)",
+      "difficulty": "hard",
+      "questionCount": 13,
+      "questions": [
+        {
+          "id": "T05-Q01",
+          "type": "single_select",
+          "question": "Given Qd = 200 − 10P and Qs = 50 + 15P, what is the equilibrium price?",
+          "options": [
+            "Rs. 4",
+            "Rs. 8",
+            "Rs. 10",
+            "Rs. 6"
+          ],
+          "correctIndex": 3,
+          "explanation": "Set Qd = Qs: 200 − 10P = 50 + 15P, so 150 = 25P and P = 6."
+        },
+        {
+          "id": "T05-Q02",
+          "type": "single_select",
+          "question": "For Qd = 200 − 10P and Qs = 50 + 15P, what is the equilibrium quantity?",
+          "options": [
+            "160 units",
+            "140 units",
+            "120 units",
+            "150 units"
+          ],
+          "correctIndex": 1,
+          "explanation": "At P = 6, Q = 200 − 10(6) = 140 units."
+        },
+        {
+          "id": "T05-Q03",
+          "type": "single_select",
+          "question": "Demand is Qd = 80 − 5P. How many units are demanded at P = Rs. 10?",
+          "options": [
+            "25",
+            "40",
+            "50",
+            "30"
+          ],
+          "correctIndex": 3,
+          "explanation": "Substitute P = 10: Qd = 80 − 5(10) = 30 units."
+        },
+        {
+          "id": "T05-Q04",
+          "type": "single_select",
+          "question": "For Qd = 80 − 5P, what price will result in demand of 50 units?",
+          "options": [
+            "Rs. 10",
+            "Rs. 6",
+            "Rs. 5",
+            "Rs. 8"
+          ],
+          "correctIndex": 1,
+          "explanation": "Set 50 = 80 − 5P; hence 5P = 30 and P = Rs. 6."
+        },
+        {
+          "id": "T05-Q05",
+          "type": "single_select",
+          "question": "Demand is Qd = ½(5 − P) and supply is Qs = 2P − 3. Find the equilibrium price.",
+          "options": [
+            "Rs. 5/2",
+            "Rs. 2",
+            "Rs. 3",
+            "Rs. 11/5"
+          ],
+          "correctIndex": 3,
+          "explanation": "Equating the equations gives ½(5 − P) = 2P − 3, so 11 = 5P and P = 11/5."
+        },
+        {
+          "id": "T05-Q06",
+          "type": "single_select",
+          "question": "Using Qd = ½(5 − P) and Qs = 2P − 3, find equilibrium quantity.",
+          "options": [
+            "5/2 units",
+            "7/5 units",
+            "11/5 units",
+            "2 units"
+          ],
+          "correctIndex": 1,
+          "explanation": "Substitute P = 11/5 into demand: Q = ½(5 − 11/5) = 7/5."
+        },
+        {
+          "id": "T05-Q07",
+          "type": "single_select",
+          "question": "For Qd = 200 − 10P and a new supply curve Qs' = 100 + 15P, what is the new equilibrium price?",
+          "options": [
+            "Rs. 5",
+            "Rs. 6",
+            "Rs. 8",
+            "Rs. 4"
+          ],
+          "correctIndex": 3,
+          "explanation": "Set 200 − 10P = 100 + 15P; 100 = 25P, so P = 4."
+        },
+        {
+          "id": "T05-Q08",
+          "type": "single_select",
+          "question": "Using the new equilibrium in the previous question, what is the new equilibrium quantity?",
+          "options": [
+            "180 units",
+            "160 units",
+            "140 units",
+            "150 units"
+          ],
+          "correctIndex": 1,
+          "explanation": "At P = 4, Q = 200 − 10(4) = 160 units."
+        },
+        {
+          "id": "T05-Q09",
+          "type": "single_select",
+          "question": "Demand is P = 5 − 2Q and supply is P = ½(Q + 5). What is equilibrium quantity?",
+          "options": [
+            "2 units",
+            "3 units",
+            "5 units",
+            "1 unit"
+          ],
+          "correctIndex": 3,
+          "explanation": "Set 5 − 2Q = ½(Q + 5); multiplying by two gives 10 − 4Q = Q + 5, so Q = 1."
+        },
+        {
+          "id": "T05-Q10",
+          "type": "single_select",
+          "question": "For the previous demand and supply functions, what is the equilibrium price?",
+          "options": [
+            "Rs. 7/2",
+            "Rs. 3",
+            "Rs. 2",
+            "Rs. 5/2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Substitute Q = 1 into P = 5 − 2Q to obtain P = Rs. 3."
+        },
+        {
+          "id": "T05-Q11",
+          "type": "single_select",
+          "question": "A per-unit tax of Rs. 6/5 is imposed and the new equilibrium quantity is 23/25 units. What is the government's tax revenue per unit of the stated quantity? ",
+          "options": [
+            "6/5",
+            "79/25",
+            "138/125",
+            "23/25"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tax revenue = tax per unit × quantity sold = (6/5)(23/25) = 138/125."
+        },
+        {
+          "id": "T05-Q12",
+          "type": "single_select",
+          "question": "A per-unit tax is Rs. 6/5 and the new consumer price is Rs. 79/25. What price is actually realized by the seller?",
+          "options": [
+            "Rs. 49/25",
+            "Rs. 79/25",
+            "Rs. 6/5",
+            "Rs. 23/25"
+          ],
+          "correctIndex": 0,
+          "explanation": "Seller realization = new equilibrium price − tax per unit = 79/25 − 6/5 = 49/25."
+        },
+        {
+          "id": "T05-Q13",
+          "type": "single_select",
+          "question": "A subsidy of Rs. 5/2 per unit is granted and the new equilibrium quantity is 2 units. What is the total subsidy granted?",
+          "options": [
+            "Rs. 10",
+            "Rs. 2",
+            "Rs. 5",
+            "Rs. 5/2"
+          ],
+          "correctIndex": 2,
+          "explanation": "Total subsidy = subsidy per unit × new quantity = (5/2) × 2 = Rs. 5."
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Elasticity of Demand: Price, Income & Cross Elasticity",
+      "difficulty": "moderate",
+      "questionCount": 8,
+      "questions": [
+        {
+          "id": "T06-Q01",
+          "type": "single_select",
+          "question": "Elasticity of demand measures:",
+          "options": [
+            "Responsiveness of quantity demanded to a change in a determinant of demand",
+            "The absolute level of market price",
+            "The total quantity produced by firms",
+            "The number of sellers in a market"
+          ],
+          "correctIndex": 0,
+          "explanation": "Elasticity measures the extent to which quantity demanded responds to changes in price, income or related-good prices."
+        },
+        {
+          "id": "T06-Q02",
+          "type": "single_select",
+          "question": "Price elasticity of demand is calculated as:",
+          "options": [
+            "Change in supply divided by change in cost",
+            "Total revenue divided by total expenditure",
+            "Percentage change in quantity demanded divided by percentage change in price",
+            "Percentage change in price divided by percentage change in income"
+          ],
+          "correctIndex": 2,
+          "explanation": "Price elasticity measures the percentage responsiveness of quantity demanded to price."
+        },
+        {
+          "id": "T06-Q03",
+          "type": "single_select",
+          "question": "If the absolute value of price elasticity is greater than one, demand is:",
+          "options": [
+            "Relatively elastic",
+            "Inelastic",
+            "Unitary elastic",
+            "Perfectly inelastic"
+          ],
+          "correctIndex": 0,
+          "explanation": "Elastic demand has an elasticity magnitude greater than one."
+        },
+        {
+          "id": "T06-Q04",
+          "type": "single_select",
+          "question": "A commodity with price elasticity equal to zero has:",
+          "options": [
+            "Unitary elastic demand",
+            "Relatively elastic demand",
+            "Perfectly inelastic demand",
+            "Perfectly elastic demand"
+          ],
+          "correctIndex": 2,
+          "explanation": "At zero elasticity, quantity demanded does not respond to price changes."
+        },
+        {
+          "id": "T06-Q05",
+          "type": "single_select",
+          "question": "Income elasticity greater than one is associated in the material with:",
+          "options": [
+            "Luxury or superior goods",
+            "Necessities only",
+            "Inferior goods",
+            "Unrelated goods"
+          ],
+          "correctIndex": 0,
+          "explanation": "Demand for luxury or superior goods increases more than proportionately as income rises."
+        },
+        {
+          "id": "T06-Q06",
+          "type": "single_select",
+          "question": "If income elasticity is positive but less than one, the good is generally classified as:",
+          "options": [
+            "A luxury good",
+            "A substitute good",
+            "A necessity or normal good",
+            "An inferior good"
+          ],
+          "correctIndex": 2,
+          "explanation": "For a necessity, demand rises less than proportionately with income."
+        },
+        {
+          "id": "T06-Q07",
+          "type": "single_select",
+          "question": "Positive cross elasticity indicates that two goods are:",
+          "options": [
+            "Substitutes",
+            "Complements",
+            "Unrelated",
+            "Perfectly inelastic"
+          ],
+          "correctIndex": 0,
+          "explanation": "For substitutes, a rise in the price of one good can increase demand for the other."
+        },
+        {
+          "id": "T06-Q08",
+          "type": "single_select",
+          "question": "Negative cross elasticity indicates that two goods are:",
+          "options": [
+            "Unrelated goods",
+            "Luxury goods",
+            "Complements",
+            "Substitutes"
+          ],
+          "correctIndex": 2,
+          "explanation": "Complementary goods are used together, so a price rise in one tends to reduce demand for the other."
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Elasticity of Demand (Numerical Problems)",
+      "difficulty": "hard",
+      "questionCount": 10,
+      "questions": [
+        {
+          "id": "T07-Q01",
+          "type": "single_select",
+          "question": "Price falls from Rs. 50 to Rs. 48 and demand rises from 100 to 110 units. Using Ep = (ΔQ/ΔP)(P/Q), what is Ep?",
+          "options": [
+            "0.25",
+            "−2.5",
+            "−0.4",
+            "2.5"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔQ = 10, ΔP = −2, P = 50 and Q = 100. Ep = (10/−2)(50/100) = −2.5."
+        },
+        {
+          "id": "T07-Q02",
+          "type": "single_select",
+          "question": "For the data in the previous question, demand is:",
+          "options": [
+            "Inelastic",
+            "Unitary elastic",
+            "Perfectly inelastic",
+            "Relatively elastic"
+          ],
+          "correctIndex": 3,
+          "explanation": "The absolute elasticity is 2.5, which is greater than one, so demand is relatively elastic."
+        },
+        {
+          "id": "T07-Q03",
+          "type": "single_select",
+          "question": "A consumer's income rises from Rs. 100 to Rs. 200 and quantity rises from 25 to 30. Calculate income elasticity using Ey = (ΔQ/ΔY)(Y/Q).",
+          "options": [
+            "2.0",
+            "0.2",
+            "0.5",
+            "1.0"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔQ = 5, ΔY = 100, initial Y = 100 and Q = 25. Ey = (5/100)(100/25) = 0.2."
+        },
+        {
+          "id": "T07-Q04",
+          "type": "single_select",
+          "question": "Advertisement expenditure increases from Rs. 6,000 to Rs. 12,000 and demand rises from 8,000 to 10,000 units. What is promotional elasticity?",
+          "options": [
+            "0.5",
+            "1.0",
+            "2.5",
+            "0.25"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ea = (ΔQ/ΔA)(A/Q) = (2,000/6,000)(6,000/8,000) = 0.25."
+        },
+        {
+          "id": "T07-Q05",
+          "type": "single_select",
+          "question": "A consumer spends Rs. 80 at Rs. 1 per unit. When price becomes Rs. 2, expenditure becomes Rs. 96. What is the new quantity?",
+          "options": [
+            "40 units",
+            "48 units",
+            "80 units",
+            "96 units"
+          ],
+          "correctIndex": 1,
+          "explanation": "New quantity equals expenditure divided by price: 96/2 = 48 units."
+        },
+        {
+          "id": "T07-Q06",
+          "type": "single_select",
+          "question": "Using the previous data, calculate price elasticity with Ep = (ΔQ/ΔP)(P/Q), using initial values.",
+          "options": [
+            "−1.0",
+            "−2.0",
+            "0.4",
+            "−0.4"
+          ],
+          "correctIndex": 3,
+          "explanation": "Initial Q = 80, new Q = 48, ΔQ = −32, ΔP = 1 and initial P = 1. Ep = (−32/1)(1/80) = −0.4."
+        },
+        {
+          "id": "T07-Q07",
+          "type": "single_select",
+          "question": "For Q = −6P + 400, what is quantity demanded when P = Rs. 10?",
+          "options": [
+            "360 units",
+            "340 units",
+            "376 units",
+            "310 units"
+          ],
+          "correctIndex": 1,
+          "explanation": "Substitute P = 10: Q = −6(10) + 400 = 340 units."
+        },
+        {
+          "id": "T07-Q08",
+          "type": "single_select",
+          "question": "For Q = −6P + 400, what is quantity demanded when P = Rs. 15?",
+          "options": [
+            "340 units",
+            "376 units",
+            "300 units",
+            "310 units"
+          ],
+          "correctIndex": 3,
+          "explanation": "Substitute P = 15: Q = −90 + 400 = 310 units."
+        },
+        {
+          "id": "T07-Q09",
+          "type": "single_select",
+          "question": "For Q = −6P + 400 at P = Rs. 4, what is Q?",
+          "options": [
+            "384 units",
+            "376 units",
+            "340 units",
+            "310 units"
+          ],
+          "correctIndex": 1,
+          "explanation": "Substitute P = 4: Q = −24 + 400 = 376 units."
+        },
+        {
+          "id": "T07-Q10",
+          "type": "single_select",
+          "question": "For Q = −6P + 400, dQ/dP = −6. What is point elasticity at P = 10 and Q = 340?",
+          "options": [
+            "Approximately −0.29",
+            "Approximately −0.064",
+            "−1.0",
+            "Approximately −0.176"
+          ],
+          "correctIndex": 3,
+          "explanation": "Point elasticity = (dQ/dP)(P/Q) = −6(10/340) ≈ −0.176."
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Economic Decision Making: Process, Elements & Types",
+      "difficulty": "moderate",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T08-Q01",
+          "type": "single_select",
+          "question": "Economic decision making is the process of selecting alternatives to:",
+          "options": [
+            "Avoid collecting relevant information",
+            "Choose the first available alternative",
+            "Maximize utility, minimize costs and achieve objectives",
+            "Maximize spending without considering resources"
+          ],
+          "correctIndex": 2,
+          "explanation": "The material defines economic decision making as choosing among alternatives to maximize utility, minimize costs and achieve objectives."
+        },
+        {
+          "id": "T08-Q02",
+          "type": "single_select",
+          "question": "Which sequence best represents the decision-making process in the lecture material?",
+          "options": [
+            "Recognize and define the situation, identify alternatives, choose and implement the best alternative",
+            "Implement an option, ignore outcomes, then define the problem",
+            "Estimate profit, advertise, and close the project",
+            "Collect funds, hire staff, and set prices only"
+          ],
+          "correctIndex": 0,
+          "explanation": "The listed process includes recognizing and defining the decision situation, identifying alternatives, and choosing and implementing the best one."
+        },
+        {
+          "id": "T08-Q03",
+          "type": "single_select",
+          "question": "The value of the next-best alternative forgone is called:",
+          "options": [
+            "Fixed cost",
+            "Marginal revenue",
+            "Opportunity cost",
+            "Sunk cost"
+          ],
+          "correctIndex": 2,
+          "explanation": "Opportunity cost is the value of the next-best alternative sacrificed."
+        },
+        {
+          "id": "T08-Q04",
+          "type": "single_select",
+          "question": "The need to give up one thing to obtain another is known as:",
+          "options": [
+            "A trade-off",
+            "A surplus",
+            "A price ceiling",
+            "A budget variance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Trade-offs arise because resources are limited and competing objectives must be balanced."
+        },
+        {
+          "id": "T08-Q05",
+          "type": "single_select",
+          "question": "A decision that recurs frequently and follows established procedures is:",
+          "options": [
+            "Strategic-only",
+            "Unstructured",
+            "Programmed",
+            "Nonprogrammed"
+          ],
+          "correctIndex": 2,
+          "explanation": "Programmed decisions are structured or recurring and are guided by predefined rules and procedures."
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Importance of Economic Decision Making in Engineering Projects",
+      "difficulty": "moderate",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T09-Q01",
+          "type": "single_select",
+          "question": "Why is economic decision making important when an engineering project has a strict budget?",
+          "options": [
+            "It removes the need for project planning",
+            "It guarantees that demand will rise",
+            "It replaces technical design",
+            "It helps control costs and optimize resource allocation"
+          ],
+          "correctIndex": 3,
+          "explanation": "Cost control helps keep projects within budget by identifying cost-effective solutions and optimizing resources."
+        },
+        {
+          "id": "T09-Q02",
+          "type": "single_select",
+          "question": "Why should an engineering project consider life cycle costs rather than only initial construction cost?",
+          "options": [
+            "Life cycle analysis ignores maintenance",
+            "Operation, maintenance and decommissioning costs also affect total cost",
+            "Initial cost is always the largest cost",
+            "Future costs are irrelevant to engineering decisions"
+          ],
+          "correctIndex": 1,
+          "explanation": "The study material warns that ignoring long-term costs can lead to poor project choices."
+        },
+        {
+          "id": "T09-Q03",
+          "type": "single_select",
+          "question": "Economic feasibility analysis is useful before implementation because it can:",
+          "options": [
+            "Guarantee that no risks will occur",
+            "Determine consumer taste with certainty",
+            "Eliminate all alternative projects",
+            "Reveal whether a project is economically viable"
+          ],
+          "correctIndex": 3,
+          "explanation": "Analysing costs and benefits early can prevent resources being committed to unviable projects."
+        },
+        {
+          "id": "T09-Q04",
+          "type": "single_select",
+          "question": "Which factor should be considered when comparing domestic and international manufacturing locations?",
+          "options": [
+            "Only the initial advertising slogan",
+            "Labour costs together with shipping, logistics and market potential",
+            "Only the number of employees",
+            "Only the building's colour"
+          ],
+          "correctIndex": 1,
+          "explanation": "The case study emphasizes comparing labour savings with shipping/logistics expenses and analysing market potential."
+        },
+        {
+          "id": "T09-Q05",
+          "type": "single_select",
+          "question": "A project decision that considers environmental impact and regulatory compliance reflects:",
+          "options": [
+            "A decision based only on purchase price",
+            "A purely promotional decision",
+            "A decision that excludes sustainability",
+            "A broader economic and engineering evaluation"
+          ],
+          "correctIndex": 3,
+          "explanation": "Engineering economic decisions also consider regulatory and environmental requirements."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Types of Estimation: ROM & Budget Estimate",
+      "difficulty": "easy",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T10-Q01",
+          "type": "single_select",
+          "question": "A Rough Order of Magnitude (ROM) estimate is also known as a:",
+          "options": [
+            "Ballpark estimate",
+            "Definitive estimate",
+            "Final audited estimate",
+            "Bottom-up estimate"
+          ],
+          "correctIndex": 0,
+          "explanation": "The source describes ROM as a ballpark, high-level estimate."
+        },
+        {
+          "id": "T10-Q02",
+          "type": "single_select",
+          "question": "At what stage is a ROM estimate most commonly prepared?",
+          "options": [
+            "Only during final audit",
+            "After project closure",
+            "Early project planning",
+            "After all work is completed"
+          ],
+          "correctIndex": 2,
+          "explanation": "ROM estimates are made early when detailed information is limited."
+        },
+        {
+          "id": "T10-Q03",
+          "type": "single_select",
+          "question": "Which feature best characterizes a ROM estimate?",
+          "options": [
+            "It is approximate and may be expressed as a range",
+            "It is based on complete engineering specifications",
+            "It has no uncertainty",
+            "It is always exact to the rupee"
+          ],
+          "correctIndex": 0,
+          "explanation": "ROM estimates deliberately acknowledge uncertainty and are often expressed as a range."
+        },
+        {
+          "id": "T10-Q04",
+          "type": "single_select",
+          "question": "A budget estimate is generally:",
+          "options": [
+            "The most detailed estimate available",
+            "Prepared only after project completion",
+            "More refined than ROM but still based on limited information",
+            "Less refined than a ROM estimate"
+          ],
+          "correctIndex": 2,
+          "explanation": "A budget estimate is a more developed approximation used for preliminary budgeting."
+        },
+        {
+          "id": "T10-Q05",
+          "type": "single_select",
+          "question": "A company estimates a project at Rs. 1 lakh to Rs. 2 lakh before detailed design. This is most likely a:",
+          "options": [
+            "ROM estimate",
+            "Definitive estimate",
+            "Bottom-up estimate",
+            "Final actual cost"
+          ],
+          "correctIndex": 0,
+          "explanation": "A broad range based on limited early information is characteristic of ROM."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Definitive Estimate & Parametric Estimate",
+      "difficulty": "moderate",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T11-Q01",
+          "type": "single_select",
+          "question": "A definitive estimate is typically prepared:",
+          "options": [
+            "Only after project cancellation",
+            "Later in the project lifecycle when detailed information is available",
+            "At the idea stage with almost no data",
+            "Before the project scope is considered"
+          ],
+          "correctIndex": 1,
+          "explanation": "Definitive estimates are produced later when the scope, plans and resource requirements are well defined."
+        },
+        {
+          "id": "T11-Q02",
+          "type": "single_select",
+          "question": "Which feature is most consistent with a definitive estimate?",
+          "options": [
+            "High uncertainty and broad ranges",
+            "Reliance only on intuition",
+            "No documented assumptions",
+            "Detailed scope and comprehensive plans"
+          ],
+          "correctIndex": 3,
+          "explanation": "Definitive estimates use detailed scope, specifications and documented assumptions."
+        },
+        {
+          "id": "T11-Q03",
+          "type": "single_select",
+          "question": "Why does a definitive estimate generally require more effort?",
+          "options": [
+            "It ignores labour and equipment",
+            "It involves a comprehensive breakdown of costs and resources",
+            "It avoids collecting project information",
+            "It uses only one rough comparison"
+          ],
+          "correctIndex": 1,
+          "explanation": "The greater detail and accuracy require time, effort and resources."
+        },
+        {
+          "id": "T11-Q04",
+          "type": "single_select",
+          "question": "A parametric estimate uses:",
+          "options": [
+            "Only a manager's intuition",
+            "The previous project's total cost without adjustment",
+            "A list of tasks with no unit rates",
+            "Statistical relationships and parameters based on historical data"
+          ],
+          "correctIndex": 3,
+          "explanation": "Parametric estimating uses relationships such as cost per square foot multiplied by project size."
+        },
+        {
+          "id": "T11-Q05",
+          "type": "single_select",
+          "question": "A building is estimated at Rs. 200 per square foot for 2,000 square feet. What is the parametric estimate?",
+          "options": [
+            "Rs. 40,00,000",
+            "Rs. 4,00,000",
+            "Rs. 2,00,000",
+            "Rs. 20,000"
+          ],
+          "correctIndex": 1,
+          "explanation": "Estimated cost = 200 × 2,000 = Rs. 4,00,000."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Analogous Estimate & Bottom-Up Estimation",
+      "difficulty": "moderate",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T12-Q01",
+          "type": "single_select",
+          "question": "Analogous estimating is primarily a:",
+          "options": [
+            "Statistical model requiring no comparison",
+            "Method based only on supplier invoices",
+            "Top-down approach using historical data from similar projects",
+            "Bottom-up summation of every task"
+          ],
+          "correctIndex": 2,
+          "explanation": "Analogous estimating relies on a similar reference project and expert judgment."
+        },
+        {
+          "id": "T12-Q02",
+          "type": "single_select",
+          "question": "What is the first important step in analogous estimating?",
+          "options": [
+            "Identify a similar reference project with usable historical data",
+            "Calculate the final invoice",
+            "Break the new project into every small task",
+            "Ignore differences in project scope"
+          ],
+          "correctIndex": 0,
+          "explanation": "The process begins by identifying a reference project similar in nature, scope and complexity."
+        },
+        {
+          "id": "T12-Q03",
+          "type": "single_select",
+          "question": "Bottom-up estimation begins by:",
+          "options": [
+            "Selecting a broad cost range",
+            "Estimating only the final deliverable",
+            "Breaking the project into smaller tasks or components",
+            "Applying one overall percentage to a past project"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bottom-up estimating identifies granular tasks and estimates each individually."
+        },
+        {
+          "id": "T12-Q04",
+          "type": "single_select",
+          "question": "Why is bottom-up estimation often more detailed than analogous estimation?",
+          "options": [
+            "It estimates individual components and then sums them",
+            "It uses no task-level information",
+            "It always uses fewer assumptions",
+            "It ignores sub-tasks"
+          ],
+          "correctIndex": 0,
+          "explanation": "Task-level estimates are aggregated to form the total project estimate."
+        },
+        {
+          "id": "T12-Q05",
+          "type": "single_select",
+          "question": "A project has task estimates of 40, 120, 300 and 90 hours. What is the total before contingency?",
+          "options": [
+            "500 hours",
+            "600 hours",
+            "550 hours",
+            "450 hours"
+          ],
+          "correctIndex": 2,
+          "explanation": "The total is 40 + 120 + 300 + 90 = 550 hours."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Simple Payback Period & Rate of Return (ROR)",
+      "difficulty": "moderate",
+      "questionCount": 7,
+      "questions": [
+        {
+          "id": "T13-Q01",
+          "type": "single_select",
+          "question": "The payback period measures:",
+          "options": [
+            "Total profit over the asset's entire life",
+            "The discount rate that makes NPV zero",
+            "The annual depreciation amount",
+            "Time required to recover the initial investment"
+          ],
+          "correctIndex": 3,
+          "explanation": "Payback period is the length of time needed to recover the initial investment."
+        },
+        {
+          "id": "T13-Q02",
+          "type": "single_select",
+          "question": "For equal annual cash inflows, the simple payback formula is:",
+          "options": [
+            "Initial investment − annual cash flow",
+            "Initial investment ÷ annual cash flow",
+            "Annual cash flow ÷ initial investment",
+            "Initial investment × annual cash flow"
+          ],
+          "correctIndex": 1,
+          "explanation": "For even cash flows, payback equals initial investment divided by annual net cash inflow."
+        },
+        {
+          "id": "T13-Q03",
+          "type": "single_select",
+          "question": "A project costs Rs. 10,500 and generates Rs. 2,500 annually. What is its payback period?",
+          "options": [
+            "2.4 years",
+            "5.0 years",
+            "3.5 years",
+            "4.2 years"
+          ],
+          "correctIndex": 3,
+          "explanation": "Payback = 10,500/2,500 = 4.2 years."
+        },
+        {
+          "id": "T13-Q04",
+          "type": "single_select",
+          "question": "A machine costs Rs. 37,500. Annual sales are Rs. 75,000 and annual outflows are Rs. 60,000. What is the payback period?",
+          "options": [
+            "4.0 years",
+            "2.5 years",
+            "1.5 years",
+            "3.0 years"
+          ],
+          "correctIndex": 1,
+          "explanation": "Net annual cash inflow = 75,000 − 60,000 = 15,000. Payback = 37,500/15,000 = 2.5 years."
+        },
+        {
+          "id": "T13-Q05",
+          "type": "single_select",
+          "question": "For uneven cash flows, payback is calculated using:",
+          "options": [
+            "Only the first year's cash flow",
+            "The average selling price",
+            "The discount rate alone",
+            "Cumulative cash inflows and the unrecovered cost in the recovery year"
+          ],
+          "correctIndex": 3,
+          "explanation": "Uneven cash flows require cumulative totals and a fraction of the year in which recovery occurs."
+        },
+        {
+          "id": "T13-Q06",
+          "type": "single_select",
+          "question": "An investment of Rs. 200,000 has cumulative inflows of Rs. 185,000 after year 3 and an inflow of Rs. 40,000 in year 4. What is payback?",
+          "options": [
+            "2.375 years",
+            "3.375 years",
+            "3.5 years",
+            "4.0 years"
+          ],
+          "correctIndex": 1,
+          "explanation": "Unrecovered cost = 15,000. Payback = 3 + 15,000/40,000 = 3.375 years."
+        },
+        {
+          "id": "T13-Q07",
+          "type": "single_select",
+          "question": "The lecture defines simple ROR as:",
+          "options": [
+            "Initial investment divided by annual saving",
+            "Net present value divided by discount rate",
+            "Annual saving multiplied by initial investment",
+            "Annual saving divided by initial investment"
+          ],
+          "correctIndex": 3,
+          "explanation": "ROR is shown as annual saving divided by initial investment and is the reciprocal of simple payback for even flows."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Time Value of Money: Future Value & Present Worth",
+      "difficulty": "moderate",
+      "questionCount": 6,
+      "questions": [
+        {
+          "id": "T14-Q01",
+          "type": "single_select",
+          "question": "The time value of money principle states that:",
+          "options": [
+            "A rupee today is worth more than a rupee received later",
+            "A rupee tomorrow is always worth more than today",
+            "Money has the same value at all times",
+            "Inflation never affects purchasing power"
+          ],
+          "correctIndex": 0,
+          "explanation": "Money available today can be invested and future purchasing power may be reduced by inflation."
+        },
+        {
+          "id": "T14-Q02",
+          "type": "single_select",
+          "question": "Future value represents:",
+          "options": [
+            "The original cost of an asset only",
+            "The total amount of tax paid",
+            "The value of a current asset at a future date based on an assumed growth rate",
+            "The value of a future payment expressed today"
+          ],
+          "correctIndex": 2,
+          "explanation": "Future value estimates what an investment made today will be worth at a future date."
+        },
+        {
+          "id": "T14-Q03",
+          "type": "single_select",
+          "question": "Which formula gives the future value of a lump sum with annual compounding?",
+          "options": [
+            "F = P(1 + i)^n",
+            "P = F(1 + i)^n",
+            "F = P/(1 + i)^n",
+            "F = P − in"
+          ],
+          "correctIndex": 0,
+          "explanation": "The future value formula compounds the present amount by the factor (1+i) for n periods."
+        },
+        {
+          "id": "T14-Q04",
+          "type": "single_select",
+          "question": "Which expression gives present worth of a future amount?",
+          "options": [
+            "P = F + in",
+            "P = F × i × n",
+            "P = F/(1 + i)^n",
+            "P = F(1 + i)^n"
+          ],
+          "correctIndex": 2,
+          "explanation": "Present worth discounts the future amount by the compounding factor."
+        },
+        {
+          "id": "T14-Q05",
+          "type": "single_select",
+          "question": "What is the present value of Rs. 1,000 due in five years at 10% annually, approximately?",
+          "options": [
+            "Rs. 621",
+            "Rs. 1,500",
+            "Rs. 750",
+            "Rs. 500"
+          ],
+          "correctIndex": 0,
+          "explanation": "P = 1,000/(1.10)^5 ≈ Rs. 621."
+        },
+        {
+          "id": "T14-Q06",
+          "type": "single_select",
+          "question": "A future value of a series of regular payments is described as:",
+          "options": [
+            "Market capitalization",
+            "Residual value",
+            "Future value of an annuity",
+            "Future value of a lump sum"
+          ],
+          "correctIndex": 2,
+          "explanation": "The material distinguishes a lump sum from an annuity, which is a series of regular payments."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Net Present Value (NPV) & Effect of Discount Rate",
+      "difficulty": "moderate",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T15-Q01",
+          "type": "single_select",
+          "question": "Net Present Value is the:",
+          "options": [
+            "Time required to recover investment",
+            "Difference between present value of cash inflows and present value of cash outflows",
+            "Sum of undiscounted cash inflows only",
+            "Ratio of annual savings to investment"
+          ],
+          "correctIndex": 1,
+          "explanation": "NPV subtracts the present value of outflows from the present value of inflows."
+        },
+        {
+          "id": "T15-Q02",
+          "type": "single_select",
+          "question": "A project with positive NPV is generally:",
+          "options": [
+            "Rejected automatically",
+            "Always postponed",
+            "Considered to have zero return",
+            "Accepted"
+          ],
+          "correctIndex": 3,
+          "explanation": "Positive NPV means present value of inflows exceeds present value of outflows."
+        },
+        {
+          "id": "T15-Q03",
+          "type": "single_select",
+          "question": "A negative NPV indicates that:",
+          "options": [
+            "The initial investment is zero",
+            "Present value of inflows is less than present value of outflows",
+            "Present value of inflows exceeds outflows",
+            "Inflows exactly equal outflows"
+          ],
+          "correctIndex": 1,
+          "explanation": "Negative NPV indicates that discounted inflows do not cover discounted outflows."
+        },
+        {
+          "id": "T15-Q04",
+          "type": "single_select",
+          "question": "What does NPV equal to zero indicate?",
+          "options": [
+            "The project has no cash flows",
+            "The project must always be rejected",
+            "The discount rate is zero",
+            "Present value of inflows equals present value of outflows"
+          ],
+          "correctIndex": 3,
+          "explanation": "At zero NPV, discounted inflows equal discounted outflows; the material says the project may be accepted or rejected."
+        },
+        {
+          "id": "T15-Q05",
+          "type": "single_select",
+          "question": "Holding cash flows constant, what generally happens to NPV when the discount rate increases?",
+          "options": [
+            "NPV becomes equal to initial investment",
+            "NPV decreases",
+            "NPV increases in every case",
+            "NPV remains unchanged"
+          ],
+          "correctIndex": 1,
+          "explanation": "A higher discount rate reduces the present value of future inflows, generally lowering NPV."
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Net Present Value (Numerical Problems)",
+      "difficulty": "hard",
+      "questionCount": 8,
+      "questions": [
+        {
+          "id": "T16-Q01",
+          "type": "single_select",
+          "question": "A project costs Rs. 2,000 now and pays Rs. 100 at the end of each of years 1, 2 and 3, plus an additional Rs. 2,500 at the end of year 3. At 10%, what is NPV approximately?",
+          "options": [
+            "−Rs. 126.97",
+            "Rs. 2,126.97",
+            "Rs. 126.97",
+            "Rs. 226.97"
+          ],
+          "correctIndex": 2,
+          "explanation": "Discount the three Rs. 100 inflows and the additional Rs. 2,500 in year 3, then subtract Rs. 2,000; the lecture result is about Rs. 126.97."
+        },
+        {
+          "id": "T16-Q02",
+          "type": "single_select",
+          "question": "A project has an initial cost of Rs. 10,000 and cash inflows of Rs. 5,000, Rs. 4,000, Rs. 3,000 and Rs. 1,000 over four years. At 10%, what is its NPV approximately?",
+          "options": [
+            "Rs. 780.18",
+            "Rs. 1,052.19",
+            "−Rs. 780.18",
+            "Rs. 10,780.18"
+          ],
+          "correctIndex": 0,
+          "explanation": "Discounting the four cash flows at 10% gives a present value of about Rs. 10,780.18; subtracting Rs. 10,000 gives Rs. 780.18."
+        },
+        {
+          "id": "T16-Q03",
+          "type": "single_select",
+          "question": "A project has an initial cost of Rs. 10,000 and cash inflows of Rs. 1,000, Rs. 3,000, Rs. 4,000 and Rs. 6,750 over four years. At 10%, what is NPV approximately?",
+          "options": [
+            "−Rs. 1,052.19",
+            "Rs. 11,052.19",
+            "Rs. 1,052.19",
+            "Rs. 780.18"
+          ],
+          "correctIndex": 2,
+          "explanation": "The discounted inflows total about Rs. 11,052.19. NPV = 11,052.19 − 10,000 = Rs. 1,052.19."
+        },
+        {
+          "id": "T16-Q04",
+          "type": "single_select",
+          "question": "If the present value of inflows is Rs. 125,000 and present value of outflows is Rs. 110,000, what is NPV?",
+          "options": [
+            "Rs. 15,000",
+            "Rs. 235,000",
+            "−Rs. 15,000",
+            "Rs. 110,000"
+          ],
+          "correctIndex": 0,
+          "explanation": "NPV = PV inflows − PV outflows = 125,000 − 110,000 = Rs. 15,000."
+        },
+        {
+          "id": "T16-Q05",
+          "type": "single_select",
+          "question": "A project requires Rs. 500,000 initially and produces discounted inflows worth Rs. 460,000. What is NPV?",
+          "options": [
+            "Rs. 960,000",
+            "Rs. 500,000",
+            "−Rs. 40,000",
+            "Rs. 40,000"
+          ],
+          "correctIndex": 2,
+          "explanation": "NPV = 460,000 − 500,000 = −Rs. 40,000."
+        },
+        {
+          "id": "T16-Q06",
+          "type": "single_select",
+          "question": "A single inflow of Rs. 12,100 is received after two years. At 10% per year, its present value is:",
+          "options": [
+            "Rs. 10,000",
+            "Rs. 11,000",
+            "Rs. 12,100",
+            "Rs. 9,000"
+          ],
+          "correctIndex": 0,
+          "explanation": "PV = 12,100/(1.10)^2 = 12,100/1.21 = Rs. 10,000."
+        },
+        {
+          "id": "T16-Q07",
+          "type": "single_select",
+          "question": "An investment of Rs. 20,000 generates Rs. 12,000 at the end of each of two years. At 10%, what is NPV approximately?",
+          "options": [
+            "−Rs. 826.45",
+            "Rs. 20,826.45",
+            "Rs. 826.45",
+            "Rs. 809.92"
+          ],
+          "correctIndex": 2,
+          "explanation": "PV = 12,000/1.10 + 12,000/(1.10)^2 ≈ 10,909.09 + 9,917.36 = Rs. 20,826.45. NPV = 20,826.45 − 20,000 = Rs. 826.45."
+        },
+        {
+          "id": "T16-Q08",
+          "type": "single_select",
+          "question": "A project costs Rs. 50,000 and produces Rs. 15,000 annually for five years. At 10%, the annuity present-worth factor is 3.7908. What is NPV?",
+          "options": [
+            "Rs. 6,862",
+            "−Rs. 6,862",
+            "Rs. 50,000",
+            "Rs. 15,000"
+          ],
+          "correctIndex": 0,
+          "explanation": "PV of inflows = 15,000 × 3.7908 = Rs. 56,862. NPV = 56,862 − 50,000 = Rs. 6,862."
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Internal Rate of Return (IRR) & XIRR",
+      "difficulty": "moderate",
+      "questionCount": 7,
+      "questions": [
+        {
+          "id": "T17-Q01",
+          "type": "single_select",
+          "question": "IRR is the discount rate at which:",
+          "options": [
+            "Initial investment equals annual sales",
+            "Payback period is maximized",
+            "Total revenue equals variable cost",
+            "NPV of all cash flows equals zero"
+          ],
+          "correctIndex": 3,
+          "explanation": "IRR is defined as the rate that makes NPV equal to zero."
+        },
+        {
+          "id": "T17-Q02",
+          "type": "single_select",
+          "question": "IRR represents:",
+          "options": [
+            "The number of years required to recover investment",
+            "An annual return rate, not the project's dollar value",
+            "The total dollar profit of a project",
+            "The initial cash outflow"
+          ],
+          "correctIndex": 1,
+          "explanation": "The source emphasizes that IRR is an annual return rate rather than the actual dollar value."
+        },
+        {
+          "id": "T17-Q03",
+          "type": "single_select",
+          "question": "At the IRR, the present value of cash inflows is:",
+          "options": [
+            "Always greater than the initial outlay",
+            "Always less than the initial outlay",
+            "Equal to zero",
+            "Equal to the initial net cash outlay"
+          ],
+          "correctIndex": 3,
+          "explanation": "IRR equates the present value of inflows with the initial net cash outflow."
+        },
+        {
+          "id": "T17-Q04",
+          "type": "single_select",
+          "question": "Which statement correctly distinguishes NPV from IRR?",
+          "options": [
+            "Neither uses discounted cash flows",
+            "NPV is a monetary amount; IRR is a discount rate",
+            "NPV is a rate; IRR is a monetary amount",
+            "Both are measures of time only"
+          ],
+          "correctIndex": 1,
+          "explanation": "NPV reports value in money terms, while IRR is the discount rate that sets NPV to zero."
+        },
+        {
+          "id": "T17-Q05",
+          "type": "single_select",
+          "question": "In the interpolation method, the two trial rates are commonly selected to produce:",
+          "options": [
+            "Two identical positive NPVs",
+            "Two zero cash flows",
+            "Only negative cash flows",
+            "One positive NPV and one negative NPV"
+          ],
+          "correctIndex": 3,
+          "explanation": "Interpolation estimates the zero-NPV rate between a rate yielding positive NPV and one yielding negative NPV."
+        },
+        {
+          "id": "T17-Q06",
+          "type": "single_select",
+          "question": "What is the main distinction between IRR and XIRR in spreadsheet-based investment analysis?",
+          "options": [
+            "XIRR accommodates cash flows occurring on irregular dates, whereas IRR assumes regular periods",
+            "IRR uses dates while XIRR assumes equal intervals",
+            "XIRR calculates only the initial investment",
+            "There is no distinction in how cash-flow timing is treated"
+          ],
+          "correctIndex": 0,
+          "explanation": "XIRR is used when cash flows occur on specific, potentially irregular dates; conventional IRR assumes equally spaced periods. This is a syllabus-aligned extension because the uploaded lecture material explains IRR but does not detail XIRR."
+        },
+        {
+          "id": "T17-Q07",
+          "type": "single_select",
+          "question": "Which information is essential when applying XIRR to a series of cash flows?",
+          "options": [
+            "Only the initial investment amount",
+            "The number of units produced in each period",
+            "The cash-flow amounts and their corresponding dates",
+            "Only the annual sales total"
+          ],
+          "correctIndex": 2,
+          "explanation": "XIRR uses the amount and date of each cash flow to account for unequal time intervals. This is a syllabus-aligned extension beyond the uploaded lecture's IRR explanation."
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Internal Rate of Return (Numerical Problems)",
+      "difficulty": "hard",
+      "questionCount": 8,
+      "questions": [
+        {
+          "id": "T18-Q01",
+          "type": "single_select",
+          "question": "A project has an initial outflow of Rs. 50,000 and five annual inflows of Rs. 15,000. Using the annuity factor 3.7908 at 10%, what is NPV at 10%?",
+          "options": [
+            "Rs. 6,862",
+            "−Rs. 6,862",
+            "Rs. 50,000",
+            "Rs. 15,000"
+          ],
+          "correctIndex": 0,
+          "explanation": "NPV = −50,000 + 15,000(3.7908) = Rs. 6,862 approximately."
+        },
+        {
+          "id": "T18-Q02",
+          "type": "single_select",
+          "question": "For the project in the previous question, a positive NPV at 10% implies that the IRR is:",
+          "options": [
+            "Exactly 10%",
+            "Zero",
+            "Greater than 10%",
+            "Less than 10%"
+          ],
+          "correctIndex": 2,
+          "explanation": "A positive NPV at 10% means the discount rate is below the rate that makes NPV zero."
+        },
+        {
+          "id": "T18-Q03",
+          "type": "single_select",
+          "question": "A trial discount rate of 20% gives a negative NPV while 10% gives a positive NPV. The IRR lies:",
+          "options": [
+            "Between 10% and 20%",
+            "Below 10%",
+            "Above 20%",
+            "At 0%"
+          ],
+          "correctIndex": 0,
+          "explanation": "The IRR is the rate between the positive- and negative-NPV trial rates where NPV becomes zero."
+        },
+        {
+          "id": "T18-Q04",
+          "type": "single_select",
+          "question": "Using interpolation, i1 = 10%, i2 = 20%, NPV at 10% = +6,000 and NPV at 20% = −4,000. Approximate IRR is:",
+          "options": [
+            "18%",
+            "12%",
+            "16%",
+            "14%"
+          ],
+          "correctIndex": 2,
+          "explanation": "IRR ≈ 10 + [(20−10)/(−4,000−6,000)](0−6,000) = 16%."
+        },
+        {
+          "id": "T18-Q05",
+          "type": "single_select",
+          "question": "A project has initial investment Rs. 100,000. Its present value of inflows at a trial rate is Rs. 108,000. What is NPV?",
+          "options": [
+            "Rs. 8,000",
+            "−Rs. 8,000",
+            "Rs. 108,000",
+            "Rs. 100,000"
+          ],
+          "correctIndex": 0,
+          "explanation": "NPV equals PV inflows minus initial investment: 108,000 − 100,000 = Rs. 8,000."
+        },
+        {
+          "id": "T18-Q06",
+          "type": "single_select",
+          "question": "At a trial rate, a project's NPV is −Rs. 5,000. What does this indicate about that trial rate relative to IRR for conventional cash flows?",
+          "options": [
+            "The trial rate equals the IRR",
+            "The project has no initial investment",
+            "The trial rate is above the IRR",
+            "The trial rate is below the IRR"
+          ],
+          "correctIndex": 2,
+          "explanation": "For conventional cash flows, a negative NPV indicates the trial discount rate is higher than the IRR."
+        },
+        {
+          "id": "T18-Q07",
+          "type": "single_select",
+          "question": "If the NPV at 12% is positive and at 16% is negative, the approximate IRR must be:",
+          "options": [
+            "Between 12% and 16%",
+            "Less than 12%",
+            "Greater than 16%",
+            "Exactly 0%"
+          ],
+          "correctIndex": 0,
+          "explanation": "The zero-NPV rate lies between the two trial rates."
+        },
+        {
+          "id": "T18-Q08",
+          "type": "single_select",
+          "question": "What is the NPV at the exact internal rate of return?",
+          "options": [
+            "Negative",
+            "Equal to the initial investment",
+            "Zero",
+            "Positive"
+          ],
+          "correctIndex": 2,
+          "explanation": "IRR is defined as the discount rate at which NPV equals zero."
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Cost Analysis: Concepts, Classification & Elements of Cost",
+      "difficulty": "moderate",
+      "questionCount": 6,
+      "questions": [
+        {
+          "id": "T19-Q01",
+          "type": "single_select",
+          "question": "Cost is best described as:",
+          "options": [
+            "The amount of revenue earned",
+            "The amount of resources given up in exchange for goods or services",
+            "Only the selling price of a product",
+            "The total number of units produced"
+          ],
+          "correctIndex": 1,
+          "explanation": "The material defines cost as resources given up, expressed in monetary units."
+        },
+        {
+          "id": "T19-Q02",
+          "type": "single_select",
+          "question": "A cost that remains constant in total over the relevant production range is:",
+          "options": [
+            "Variable cost",
+            "Marginal cost",
+            "Direct material cost",
+            "Fixed cost"
+          ],
+          "correctIndex": 3,
+          "explanation": "Fixed cost remains constant and does not depend on units produced within the relevant range."
+        },
+        {
+          "id": "T19-Q03",
+          "type": "single_select",
+          "question": "A cost that changes with output is:",
+          "options": [
+            "Period cost only",
+            "Variable cost",
+            "Fixed cost",
+            "Sunk cost"
+          ],
+          "correctIndex": 1,
+          "explanation": "Variable cost varies with the number of units produced."
+        },
+        {
+          "id": "T19-Q04",
+          "type": "single_select",
+          "question": "Which is an element of manufacturing cost?",
+          "options": [
+            "Advertising expense only",
+            "Office rent only",
+            "Sales commission only",
+            "Direct material cost"
+          ],
+          "correctIndex": 3,
+          "explanation": "Manufacturing cost includes direct material and direct labour, along with manufacturing overhead."
+        },
+        {
+          "id": "T19-Q05",
+          "type": "single_select",
+          "question": "The cost of producing one additional unit is called:",
+          "options": [
+            "Sunk cost",
+            "Marginal cost",
+            "Average fixed cost",
+            "Opportunity cost"
+          ],
+          "correctIndex": 1,
+          "explanation": "Marginal cost is the cost of producing an additional unit."
+        },
+        {
+          "id": "T19-Q06",
+          "type": "single_select",
+          "question": "If selecting project X prevents investment in project Y, the value of Y forgone is:",
+          "options": [
+            "Direct labour cost",
+            "Fixed overhead",
+            "Depreciation",
+            "Opportunity cost"
+          ],
+          "correctIndex": 3,
+          "explanation": "Opportunity cost is the value of the next-best alternative that cannot be pursued."
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Life Cycle Cost Methods & Project Financing Options",
+      "difficulty": "moderate",
+      "questionCount": 6,
+      "questions": [
+        {
+          "id": "T20-Q01",
+          "type": "single_select",
+          "question": "Life Cycle Cost (LCC) analysis evaluates:",
+          "options": [
+            "Only annual revenue",
+            "Only the resale value",
+            "Total cost of ownership over an asset's or project's entire lifespan",
+            "Only the initial purchase price"
+          ],
+          "correctIndex": 2,
+          "explanation": "LCC includes costs incurred throughout the life of an asset or project."
+        },
+        {
+          "id": "T20-Q02",
+          "type": "single_select",
+          "question": "Which cost is typically included in life cycle cost analysis?",
+          "options": [
+            "Operation and maintenance",
+            "Only advertising",
+            "Only share capital",
+            "Only market capitalization"
+          ],
+          "correctIndex": 0,
+          "explanation": "LCC considers initial, operating, maintenance and other lifecycle costs such as training and disposal."
+        },
+        {
+          "id": "T20-Q03",
+          "type": "single_select",
+          "question": "A software system has initial development cost Rs. 200,000, operating and maintenance cost Rs. 150,000, training Rs. 10,000, hosting Rs. 50,000 and disposal Rs. 5,000. What is LCC?",
+          "options": [
+            "Rs. 400,000",
+            "Rs. 425,000",
+            "Rs. 415,000",
+            "Rs. 405,000"
+          ],
+          "correctIndex": 2,
+          "explanation": "LCC = 200,000 + 150,000 + 10,000 + 50,000 + 5,000 = Rs. 415,000."
+        },
+        {
+          "id": "T20-Q04",
+          "type": "single_select",
+          "question": "Debt financing involves:",
+          "options": [
+            "Borrowing funds and paying interest over time",
+            "Selling ownership shares without repayment",
+            "Receiving grants with no conditions",
+            "Using an asset without buying it"
+          ],
+          "correctIndex": 0,
+          "explanation": "Debt financing obtains funds from a lender and involves interest payments."
+        },
+        {
+          "id": "T20-Q05",
+          "type": "single_select",
+          "question": "Equity financing raises capital by:",
+          "options": [
+            "Leasing machinery",
+            "Issuing a supplier invoice",
+            "Selling shares and giving investors an ownership stake",
+            "Taking a bank loan"
+          ],
+          "correctIndex": 2,
+          "explanation": "Equity financing involves selling shares; investors obtain ownership and share profits."
+        },
+        {
+          "id": "T20-Q06",
+          "type": "single_select",
+          "question": "Which financing option allows a business to use an asset without purchasing it?",
+          "options": [
+            "Leasing",
+            "Equity financing",
+            "Market capitalization",
+            "Asset-based valuation"
+          ],
+          "correctIndex": 0,
+          "explanation": "Leasing provides use of assets such as equipment or real estate without buying them."
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "Break-Even Analysis (Cost–Volume–Profit Analysis)",
+      "difficulty": "moderate",
+      "questionCount": 6,
+      "questions": [
+        {
+          "id": "T21-Q01",
+          "type": "single_select",
+          "question": "Break-even analysis studies the relationship between:",
+          "options": [
+            "Only demand and consumer income",
+            "Only interest rates and inflation",
+            "Only assets and liabilities",
+            "Fixed and variable costs, sales and profit"
+          ],
+          "correctIndex": 3,
+          "explanation": "CVP/break-even analysis examines how fixed and variable costs relate to sales and profit."
+        },
+        {
+          "id": "T21-Q02",
+          "type": "single_select",
+          "question": "At the break-even point:",
+          "options": [
+            "Profit is maximized",
+            "Total revenue equals total cost",
+            "Total revenue is zero",
+            "Variable cost equals fixed cost in every case"
+          ],
+          "correctIndex": 1,
+          "explanation": "Break-even is the no-profit-no-loss point where revenue equals total cost."
+        },
+        {
+          "id": "T21-Q03",
+          "type": "single_select",
+          "question": "For production above the break-even quantity, assuming the same price and cost structure:",
+          "options": [
+            "The firm necessarily incurs a loss",
+            "Revenue becomes zero",
+            "Fixed cost becomes variable",
+            "Total revenue exceeds total cost and the firm earns profit"
+          ],
+          "correctIndex": 3,
+          "explanation": "The lecture states that output above break-even generates profit."
+        },
+        {
+          "id": "T21-Q04",
+          "type": "single_select",
+          "question": "In the CVP expression P = −F + (S − V)N, what does (S − V) represent?",
+          "options": [
+            "Average fixed cost",
+            "Marginal contribution per unit",
+            "Total fixed cost",
+            "Total sales revenue"
+          ],
+          "correctIndex": 1,
+          "explanation": "Selling price minus variable cost per unit is the contribution per unit."
+        },
+        {
+          "id": "T21-Q05",
+          "type": "single_select",
+          "question": "If selling price per unit is Rs. 50 and variable cost per unit is Rs. 10, contribution per unit is:",
+          "options": [
+            "Rs. 60",
+            "Rs. 10",
+            "Rs. 50",
+            "Rs. 40"
+          ],
+          "correctIndex": 3,
+          "explanation": "Contribution per unit = selling price − variable cost = 50 − 10 = Rs. 40."
+        },
+        {
+          "id": "T21-Q06",
+          "type": "single_select",
+          "question": "Which change, with other factors constant, generally increases break-even quantity?",
+          "options": [
+            "A decrease in variable cost",
+            "An increase in fixed cost",
+            "A decrease in fixed cost",
+            "An increase in selling price"
+          ],
+          "correctIndex": 1,
+          "explanation": "Break-even quantity equals fixed cost divided by contribution per unit; higher fixed cost raises the quantity required."
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Break-Even Analysis: Core Quantity & Sales Numericals",
+      "difficulty": "hard",
+      "questionCount": 8,
+      "questions": [
+        {
+          "id": "T22-Q01",
+          "type": "single_select",
+          "question": "Fixed cost is Rs. 10,00,000, variable cost per unit Rs. 10 and selling price Rs. 50. What is break-even quantity?",
+          "options": [
+            "25,000 units",
+            "20,000 units",
+            "10,000 units",
+            "50,000 units"
+          ],
+          "correctIndex": 0,
+          "explanation": "BEP quantity = F/(S−V) = 10,00,000/(50−10) = 25,000 units."
+        },
+        {
+          "id": "T22-Q02",
+          "type": "single_select",
+          "question": "Using fixed cost Rs. 10,00,000, variable cost Rs. 10 and selling price Rs. 50, what is break-even sales value?",
+          "options": [
+            "Rs. 25,00,000",
+            "Rs. 50,00,000",
+            "Rs. 12,50,000",
+            "Rs. 10,00,000"
+          ],
+          "correctIndex": 2,
+          "explanation": "Break-even sales = 25,000 units × Rs. 50 = Rs. 12,50,000."
+        },
+        {
+          "id": "T22-Q03",
+          "type": "single_select",
+          "question": "Fixed cost is Rs. 20,00,000, variable cost per unit Rs. 100 and selling price Rs. 200. Find BEP quantity.",
+          "options": [
+            "20,000 units",
+            "10,000 units",
+            "40,000 units",
+            "25,000 units"
+          ],
+          "correctIndex": 0,
+          "explanation": "BEP quantity = 20,00,000/(200−100) = 20,000 units."
+        },
+        {
+          "id": "T22-Q04",
+          "type": "single_select",
+          "question": "A firm sells 60,000 units at Rs. 200 each. If break-even sales are Rs. 40,00,000, what is margin of safety in sales value?",
+          "options": [
+            "Rs. 40,00,000",
+            "Rs. 20,00,000",
+            "Rs. 80,00,000",
+            "Rs. 1,20,00,000"
+          ],
+          "correctIndex": 2,
+          "explanation": "Actual sales = 60,000 × 200 = Rs. 1,20,00,000. Margin of safety = 1,20,00,000 − 40,00,000 = Rs. 80,00,000."
+        },
+        {
+          "id": "T22-Q05",
+          "type": "single_select",
+          "question": "Sales are Rs. 1,20,000 and variable costs are Rs. 45,000. What is contribution?",
+          "options": [
+            "Rs. 75,000",
+            "Rs. 1,65,000",
+            "Rs. 45,000",
+            "Rs. 25,000"
+          ],
+          "correctIndex": 0,
+          "explanation": "Contribution = Sales − Variable costs = 1,20,000 − 45,000 = Rs. 75,000."
+        },
+        {
+          "id": "T22-Q06",
+          "type": "single_select",
+          "question": "If contribution is Rs. 75,000 and fixed cost is Rs. 25,000, what is profit?",
+          "options": [
+            "Rs. 75,000",
+            "Rs. 25,000",
+            "Rs. 50,000",
+            "Rs. 1,00,000"
+          ],
+          "correctIndex": 2,
+          "explanation": "Profit = Contribution − Fixed cost = 75,000 − 25,000 = Rs. 50,000."
+        },
+        {
+          "id": "T22-Q07",
+          "type": "single_select",
+          "question": "A company has sales of Rs. 80,000, variable costs of Rs. 35,000 and fixed costs of Rs. 15,000. What is profit?",
+          "options": [
+            "Rs. 30,000",
+            "Rs. 45,000",
+            "Rs. 35,000",
+            "Rs. 15,000"
+          ],
+          "correctIndex": 0,
+          "explanation": "Contribution = 80,000 − 35,000 = 45,000. Profit = 45,000 − 15,000 = Rs. 30,000."
+        },
+        {
+          "id": "T22-Q08",
+          "type": "single_select",
+          "question": "Fixed cost is Rs. 15,000 and contribution-to-sales ratio is 25%. What are break-even sales?",
+          "options": [
+            "Rs. 15,000",
+            "Rs. 75,000",
+            "Rs. 60,000",
+            "Rs. 45,000"
+          ],
+          "correctIndex": 2,
+          "explanation": "Break-even sales = Fixed cost/PV ratio = 15,000/0.25 = Rs. 60,000."
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Break-Even Analysis: P/V Ratio & Margin of Safety Numericals",
+      "difficulty": "hard",
+      "questionCount": 8,
+      "questions": [
+        {
+          "id": "T23-Q01",
+          "type": "single_select",
+          "question": "The P/V ratio is calculated as:",
+          "options": [
+            "Profit ÷ Variable cost × 100",
+            "Contribution ÷ Sales × 100",
+            "Sales ÷ Contribution × 100",
+            "Fixed cost ÷ Sales × 100"
+          ],
+          "correctIndex": 1,
+          "explanation": "P/V ratio is the contribution margin expressed as a percentage of sales."
+        },
+        {
+          "id": "T23-Q02",
+          "type": "single_select",
+          "question": "Sales are Rs. 1,20,000 and variable costs are Rs. 45,000. What is the P/V ratio?",
+          "options": [
+            "37.5%",
+            "25%",
+            "75%",
+            "62.5%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Contribution = 75,000. P/V ratio = 75,000/1,20,000 × 100 = 62.5%."
+        },
+        {
+          "id": "T23-Q03",
+          "type": "single_select",
+          "question": "Actual sales are Rs. 2,00,000 and break-even sales are Rs. 1,50,000. What is margin of safety?",
+          "options": [
+            "Rs. 3,50,000",
+            "Rs. 50,000",
+            "Rs. 1,50,000",
+            "Rs. 2,00,000"
+          ],
+          "correctIndex": 1,
+          "explanation": "Margin of safety = Actual sales − Break-even sales = Rs. 50,000."
+        },
+        {
+          "id": "T23-Q04",
+          "type": "single_select",
+          "question": "If actual sales are Rs. 2,00,000 and margin of safety is Rs. 50,000, what are break-even sales?",
+          "options": [
+            "Rs. 2,50,000",
+            "Rs. 50,000",
+            "Rs. 2,00,000",
+            "Rs. 1,50,000"
+          ],
+          "correctIndex": 3,
+          "explanation": "Break-even sales = Actual sales − Margin of safety = 2,00,000 − 50,000 = Rs. 1,50,000."
+        },
+        {
+          "id": "T23-Q05",
+          "type": "single_select",
+          "question": "A firm has profit of Rs. 30,000 and contribution of Rs. 45,000. What is fixed cost?",
+          "options": [
+            "Rs. 75,000",
+            "Rs. 15,000",
+            "Rs. 30,000",
+            "Rs. 45,000"
+          ],
+          "correctIndex": 1,
+          "explanation": "Profit = Contribution − Fixed cost, so fixed cost = 45,000 − 30,000 = Rs. 15,000."
+        },
+        {
+          "id": "T23-Q06",
+          "type": "single_select",
+          "question": "Sales are Rs. 80,000 and variable costs Rs. 35,000. What is contribution?",
+          "options": [
+            "Rs. 35,000",
+            "Rs. 80,000",
+            "Rs. 1,15,000",
+            "Rs. 45,000"
+          ],
+          "correctIndex": 3,
+          "explanation": "Contribution = Sales − Variable costs = Rs. 45,000."
+        },
+        {
+          "id": "T23-Q07",
+          "type": "single_select",
+          "question": "A low margin of safety usually indicates:",
+          "options": [
+            "Sales are always above forecast",
+            "Higher risk that a reduction in activity may cause losses",
+            "The firm has no fixed costs",
+            "The firm is earning maximum profit"
+          ],
+          "correctIndex": 1,
+          "explanation": "The source notes that a low margin of safety can be dangerous because a small fall in activity may cause losses."
+        },
+        {
+          "id": "T23-Q08",
+          "type": "single_select",
+          "question": "If contribution is Rs. 40,000 on sales of Rs. 1,00,000, what is P/V ratio?",
+          "options": [
+            "25%",
+            "60%",
+            "4%",
+            "40%"
+          ],
+          "correctIndex": 3,
+          "explanation": "P/V ratio = 40,000/1,00,000 × 100 = 40%."
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Budget and Budgetary Control",
+      "difficulty": "easy",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T24-Q01",
+          "type": "single_select",
+          "question": "A budget is:",
+          "options": [
+            "A list of assets without financial targets",
+            "A method of calculating elasticity",
+            "A financial plan of expected income and expenditure over a period",
+            "A record of past sales only"
+          ],
+          "correctIndex": 2,
+          "explanation": "A budget outlines expected income and expenditure for a specified period."
+        },
+        {
+          "id": "T24-Q02",
+          "type": "single_select",
+          "question": "Budgetary control involves comparing:",
+          "options": [
+            "Actual financial performance with budgeted figures",
+            "Only current sales with competitor prices",
+            "Only cash inflows with inflation",
+            "Production output with population"
+          ],
+          "correctIndex": 0,
+          "explanation": "Budgetary control monitors actual performance against the budget and supports corrective action."
+        },
+        {
+          "id": "T24-Q03",
+          "type": "single_select",
+          "question": "A favorable expense variance occurs when:",
+          "options": [
+            "Actual revenue is lower than budgeted revenue",
+            "Actual expenses equal twice the budget",
+            "Actual expenses are lower than budgeted expenses",
+            "Actual expenses are higher than budgeted expenses"
+          ],
+          "correctIndex": 2,
+          "explanation": "The material classifies lower actual expenses or higher actual revenues as favorable."
+        },
+        {
+          "id": "T24-Q04",
+          "type": "single_select",
+          "question": "Which is a key step in budgetary control?",
+          "options": [
+            "Variance analysis",
+            "Ignoring deviations",
+            "Avoiding corrective action",
+            "Preparing budgets only after the period ends"
+          ],
+          "correctIndex": 0,
+          "explanation": "Variance analysis identifies differences between actual and budgeted results."
+        },
+        {
+          "id": "T24-Q05",
+          "type": "single_select",
+          "question": "A marketing department budgets Rs. 500,000 but spends Rs. 450,000. What is the expense variance?",
+          "options": [
+            "Rs. 450,000 favorable",
+            "Rs. 500,000 unfavorable",
+            "Rs. 50,000 favorable",
+            "Rs. 50,000 unfavorable"
+          ],
+          "correctIndex": 2,
+          "explanation": "Actual spending is Rs. 50,000 below budget, producing a favorable expense variance."
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Concept of Budgeting: Fixed vs. Flexible Budgets",
+      "difficulty": "moderate",
+      "questionCount": 5,
+      "questions": [
+        {
+          "id": "T25-Q01",
+          "type": "single_select",
+          "question": "A fixed budget remains:",
+          "options": [
+            "Automatically adjusted to actual output",
+            "Based only on variable costs",
+            "Unchanged only when sales rise",
+            "Constant regardless of changes in activity levels"
+          ],
+          "correctIndex": 3,
+          "explanation": "A fixed budget is static and does not adjust to activity or sales volume."
+        },
+        {
+          "id": "T25-Q02",
+          "type": "single_select",
+          "question": "A flexible budget adjusts according to:",
+          "options": [
+            "The market capitalization",
+            "Actual activity or production level",
+            "The previous year's budget only",
+            "The number of shareholders"
+          ],
+          "correctIndex": 1,
+          "explanation": "Flexible budgets recalculate amounts based on activity, production or revenue."
+        },
+        {
+          "id": "T25-Q03",
+          "type": "single_select",
+          "question": "Which environment is most suitable for a fixed budget?",
+          "options": [
+            "Highly volatile activity levels",
+            "Uncertain production volumes",
+            "Rapidly changing demand",
+            "Stable and predictable operations"
+          ],
+          "correctIndex": 3,
+          "explanation": "Fixed budgets are easier to use when costs and income are predictable."
+        },
+        {
+          "id": "T25-Q04",
+          "type": "single_select",
+          "question": "Which cost normally remains unchanged when preparing a flexible budget at different output levels?",
+          "options": [
+            "Variable overhead",
+            "Fixed overhead",
+            "Direct materials",
+            "Direct labour"
+          ],
+          "correctIndex": 1,
+          "explanation": "Variable costs change with output, while fixed overhead remains constant."
+        },
+        {
+          "id": "T25-Q05",
+          "type": "single_select",
+          "question": "A company has variable costs of Rs. 10 per unit and fixed overhead of Rs. 20,000. At 12,000 units, what is the flexible budget total?",
+          "options": [
+            "Rs. 1,20,000",
+            "Rs. 1,00,000",
+            "Rs. 1,60,000",
+            "Rs. 1,40,000"
+          ],
+          "correctIndex": 3,
+          "explanation": "Variable cost = 10 × 12,000 = Rs. 1,20,000. Add fixed overhead Rs. 20,000 for a total of Rs. 1,40,000."
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Types of Budgets & Budgeting Techniques",
+      "difficulty": "moderate",
+      "questionCount": 8,
+      "questions": [
+        {
+          "id": "T26-Q01",
+          "type": "single_select",
+          "question": "Incremental budgeting uses:",
+          "options": [
+            "The previous period's budget as a base with adjustments",
+            "A zero starting point for every expense",
+            "Only activity-based cost drivers",
+            "Only performance outcomes"
+          ],
+          "correctIndex": 0,
+          "explanation": "Incremental budgeting adjusts the previous year's budget for changes such as inflation or new projects."
+        },
+        {
+          "id": "T26-Q02",
+          "type": "single_select",
+          "question": "Zero-Based Budgeting requires:",
+          "options": [
+            "No review of existing expenditure",
+            "Departments to use identical budgets",
+            "Every expense to be justified from scratch",
+            "Only a percentage increase over last year"
+          ],
+          "correctIndex": 2,
+          "explanation": "ZBB starts from zero and requires justification of all expenses."
+        },
+        {
+          "id": "T26-Q03",
+          "type": "single_select",
+          "question": "Activity-Based Budgeting allocates resources based on:",
+          "options": [
+            "Activities and the resources needed to perform them",
+            "The previous year's spending only",
+            "Share price and market capitalization",
+            "The number of managers"
+          ],
+          "correctIndex": 0,
+          "explanation": "ABB estimates the cost of activities required to produce goods or services."
+        },
+        {
+          "id": "T26-Q04",
+          "type": "single_select",
+          "question": "Performance-Based Budgeting links funds to:",
+          "options": [
+            "The number of suppliers",
+            "The current account balance",
+            "Achievement of specific targets or outcomes",
+            "Historical expenditure alone"
+          ],
+          "correctIndex": 2,
+          "explanation": "PBB allocates funds according to expected or achieved performance indicators."
+        },
+        {
+          "id": "T26-Q05",
+          "type": "single_select",
+          "question": "Rolling budgeting is characterized by:",
+          "options": [
+            "Continuously adding a new budget period as the current period ends",
+            "Preparing one budget that is never updated",
+            "Starting every line item at zero",
+            "Setting budgets only at the department level"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rolling budgets are continuously updated and extended to maintain a forward-looking period."
+        },
+        {
+          "id": "T26-Q06",
+          "type": "single_select",
+          "question": "In top-down budgeting, overall targets are set by:",
+          "options": [
+            "External customers",
+            "Suppliers",
+            "Senior management",
+            "Individual employees independently"
+          ],
+          "correctIndex": 2,
+          "explanation": "Senior management establishes overall targets and distributes allocations to departments."
+        },
+        {
+          "id": "T26-Q07",
+          "type": "single_select",
+          "question": "In bottom-up budgeting, the process begins with:",
+          "options": [
+            "Departments preparing their own budgets",
+            "The CEO setting every line item",
+            "A regulator allocating all expenses",
+            "The finance team ignoring departments"
+          ],
+          "correctIndex": 0,
+          "explanation": "Departments develop budgets based on their needs, which are consolidated into the overall budget."
+        },
+        {
+          "id": "T26-Q08",
+          "type": "single_select",
+          "question": "Which technique allocates money to categories and restricts further spending once an envelope is empty?",
+          "options": [
+            "Rolling budgeting",
+            "Performance-based budgeting",
+            "Envelope budgeting",
+            "Capital budgeting"
+          ],
+          "correctIndex": 2,
+          "explanation": "Envelope budgeting assigns money to categories; spending in a category stops when its allocation is exhausted."
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Risk Analysis & Risk vs. Returns",
+      "difficulty": "moderate",
+      "questionCount": 7,
+      "questions": [
+        {
+          "id": "T27-Q01",
+          "type": "single_select",
+          "question": "Risk in engineering economics refers to:",
+          "options": [
+            "The number of alternatives available",
+            "Uncertainty and variability in project or investment outcomes",
+            "A guaranteed financial gain",
+            "The fixed cost of a project"
+          ],
+          "correctIndex": 1,
+          "explanation": "Risk concerns uncertainty and the possibility that outcomes differ from expectations."
+        },
+        {
+          "id": "T27-Q02",
+          "type": "single_select",
+          "question": "Business risk may arise from:",
+          "options": [
+            "Only the colour of a product",
+            "A guaranteed government payment",
+            "The depreciation method alone",
+            "Economic fluctuations, demand changes and competitive pressures"
+          ],
+          "correctIndex": 3,
+          "explanation": "Business risk reflects uncertainty in market and industry conditions."
+        },
+        {
+          "id": "T27-Q03",
+          "type": "single_select",
+          "question": "Risk assessment commonly evaluates:",
+          "options": [
+            "Only the number of employees",
+            "Probability of an event and its potential impact",
+            "Only the project's initial cost",
+            "Only the expected selling price"
+          ],
+          "correctIndex": 1,
+          "explanation": "The source describes probability and impact as central components of risk assessment."
+        },
+        {
+          "id": "T27-Q04",
+          "type": "single_select",
+          "question": "Expected value analysis helps decision-makers:",
+          "options": [
+            "Eliminate all uncertainty",
+            "Guarantee the highest possible return",
+            "Avoid considering alternative outcomes",
+            "Compare possible outcomes using their associated probabilities"
+          ],
+          "correctIndex": 3,
+          "explanation": "Expected value combines outcomes and probabilities to support decisions under risk."
+        },
+        {
+          "id": "T27-Q05",
+          "type": "single_select",
+          "question": "A decision tree is:",
+          "options": [
+            "A demand curve",
+            "A graphical representation of decision points and possible outcomes",
+            "A budget that never changes",
+            "A method of calculating depreciation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Decision trees represent decisions, possible outcomes and associated risks or uncertainties."
+        },
+        {
+          "id": "T27-Q06",
+          "type": "single_select",
+          "question": "The risk-return relationship is generally described as:",
+          "options": [
+            "Higher risk always guarantees higher returns",
+            "Lower risk always produces the highest return",
+            "Risk and return are unrelated in every case",
+            "Higher risk may be associated with the potential for higher returns"
+          ],
+          "correctIndex": 3,
+          "explanation": "The material describes a generally positive relationship between risk and potential return, not a guarantee."
+        },
+        {
+          "id": "T27-Q07",
+          "type": "single_select",
+          "question": "Which is an example of risk mitigation?",
+          "options": [
+            "Increasing exposure without analysis",
+            "Design improvements and contingency planning to reduce probability or impact",
+            "Ignoring risks until the project ends",
+            "Removing all project monitoring"
+          ],
+          "correctIndex": 1,
+          "explanation": "Risk mitigation proactively reduces the likelihood or impact of identified risks."
+        }
+      ]
+    }
+  ]
+}
+
